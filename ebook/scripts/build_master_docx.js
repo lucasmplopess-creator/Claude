@@ -116,6 +116,28 @@ function annexSection() {
   return children;
 }
 
+function legalSection() {
+  return [
+    new Paragraph({ spacing: { after: 100 }, children: [new TextRun({ text: "Direitos Autorais e Contato", bold: true, color: palette.cover, size: 28, font: FONT })] }),
+    new Paragraph({ spacing: { after: 160 }, children: [new TextRun({ text: "Copyright and Contact", italics: true, color: palette.step6, size: 20, font: FONT })] }),
+    fmPara("English Speaking Practice · Treino de Conversação"),
+    fmPara("© 2026 Lumos Social. Todos os direitos reservados."),
+    fmPara("Este material é protegido por direitos autorais. É proibida a reprodução, distribuição ou revenda deste conteúdo, total ou parcial, sem autorização prévia por escrito de Lumos Social."),
+    new Paragraph({ spacing: { after: 120, line: 276 }, children: [
+      new TextRun({ text: "Contato e suporte: ", bold: true, color: palette.cover, size: 21, font: FONT }),
+      new TextRun({ text: "contato.lumossocial@gmail.com", color: palette.grey, size: 21, font: FONT }),
+    ] }),
+    new Paragraph({ spacing: { after: 120, line: 276 }, children: [
+      new TextRun({ text: "Garantia: ", bold: true, color: palette.cover, size: 21, font: FONT }),
+      new TextRun({ text: "você tem 7 (sete) dias corridos a partir da data da compra para solicitar o reembolso integral, sem necessidade de justificativa, conforme o direito de arrependimento previsto no art. 49 do Código de Defesa do Consumidor para compras realizadas fora do estabelecimento comercial. Basta entrar em contato pelo e-mail acima.", color: palette.grey, size: 21, font: FONT }),
+    ] }),
+    new Paragraph({ spacing: { after: 200 }, children: [new TextRun({
+      text: "© 2026 Lumos Social. All rights reserved. Reproduction, distribution or resale of this material, in whole or in part, without prior written authorization from Lumos Social is prohibited. Support: contato.lumossocial@gmail.com. Refund: full refund within 7 days of purchase, no questions asked.",
+      italics: true, color: palette.lightGrey, size: 17, font: FONT,
+    })] }),
+  ];
+}
+
 async function main() {
   const coverBuffer = fs.readFileSync(path.join(__dirname, "..", "assets", "cover.png"));
 
@@ -123,6 +145,9 @@ async function main() {
     new Paragraph({ children: [new TextRun({ text: "English Speaking Practice", bold: true, color: palette.cover, size: 58, font: FONT })] }),
     new Paragraph({ spacing: { after: 200 }, children: [new TextRun({ text: "Treino de Conversação", italics: true, color: palette.step6, size: 27, font: FONT })] }),
 
+    ...legalSection(),
+
+    new Paragraph({ pageBreakBefore: true, spacing: { after: 0 }, children: [new TextRun({ text: " ", size: 2 })] }),
     fmHeading("Boas-vindas", "Welcome"),
     fmPara("Você já consegue ler um texto em inglês. Já assiste vídeo com legenda e entende boa parte do que se fala. Mas na hora de abrir a boca (numa reunião, numa entrevista, numa conversa de corredor com um estrangeiro) trava."),
     fmPara("O English Speaking Practice foi criado para resolver exatamente isso: um protocolo semanal de estudo que leva você, toda semana, de um tema relevante do mundo real até uma conversa sustentada em inglês, com argumento, opinião e confiança."),

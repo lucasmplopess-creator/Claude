@@ -48,6 +48,8 @@ const masterCss = `
   .fm h2 { background: #${palette.cover}; color: #fff; padding: 6px 12px; font-size: 12pt; border-radius: 3px; margin: 16px 0 4px 0; }
   .fm h2 .en { display: block; font-weight: normal; font-style: italic; font-size: 8.5pt; color: #8fc4ec; margin-top: 1px; }
   .fm p { margin: 0 0 7px 0; }
+  .legal-page { page-break-after: always; }
+  .legal-page .legal-en { font-style: italic; color: #97A6B5; font-size: 8.5pt; margin-top: 10px; }
   .fm ul { margin: 4px 0 10px 0; padding-left: 20px; }
   .fm li { margin-bottom: 4px; }
   .fm table { width: 100%; border-collapse: collapse; margin: 6px 0 12px 0; font-size: 9.5pt; }
@@ -149,6 +151,18 @@ function dividerPage(block) {
   </div>`;
 }
 
+const legalPageHtml = `
+<div class="fm legal-page">
+  <h2>Direitos Autorais e Contato<span class="en">Copyright and Contact</span></h2>
+  <p><b>English Speaking Practice</b> &nbsp;·&nbsp; Treino de Conversação</p>
+  <p>© 2026 Lumos Social. Todos os direitos reservados.</p>
+  <p>Este material é protegido por direitos autorais. É proibida a reprodução, distribuição ou revenda deste conteúdo, total ou parcial, sem autorização prévia por escrito de Lumos Social.</p>
+  <p><b>Contato e suporte:</b> contato.lumossocial@gmail.com</p>
+  <p><b>Garantia:</b> você tem 7 (sete) dias corridos a partir da data da compra para solicitar o reembolso integral, sem necessidade de justificativa, conforme o direito de arrependimento previsto no art. 49 do Código de Defesa do Consumidor para compras realizadas fora do estabelecimento comercial. Basta entrar em contato pelo e-mail acima.</p>
+  <p class="legal-en">© 2026 Lumos Social. All rights reserved. Reproduction, distribution or resale of this material, in whole or in part, without prior written authorization from Lumos Social is prohibited. Support: contato.lumossocial@gmail.com. Refund: full refund within 7 days of purchase, no questions asked.</p>
+</div>
+`;
+
 const frontMatterHtml = `
 <div class="fm">
   <h1 class="booktitle">English Speaking Practice</h1>
@@ -196,6 +210,7 @@ const frontMatterHtml = `
 function main() {
   const parts = [];
   parts.push(`<div class="cover-page"><img src="file://${path.join(__dirname, "..", "assets", "cover.png")}"></div>`);
+  parts.push(legalPageHtml);
   parts.push(frontMatterHtml);
   parts.push(tocPage());
   for (const block of blocks) {

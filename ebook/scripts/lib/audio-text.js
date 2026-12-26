@@ -35,13 +35,16 @@ function expressionsText(theme) {
 }
 
 const AUDIO_BASE_URL = "https://raw.githubusercontent.com/lucasmplopess-creator/Claude/claude/ebook-english-speaking-practice-klm091/ebook";
+const DRIVE_LINKS = require("./drive-links.json");
 
 function audioBase(theme) {
   return theme.audioFile.replace(/^audio\//, "").replace(/\.mp3$/, "");
 }
 
 function variant(file, text) {
-  return { file, text, url: `${AUDIO_BASE_URL}/${file}` };
+  const filename = file.replace(/^audio\//, "");
+  const url = DRIVE_LINKS[filename] || `${AUDIO_BASE_URL}/${file}`;
+  return { file, text, url };
 }
 
 function audioVariants(theme) {
