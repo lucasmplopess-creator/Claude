@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Guia de Frases Prontas</title>
+<style>
+  @page {
+    size: A4;
+    margin: 1.7cm 2cm 1.9cm 2cm;
+    @top-right { content: "Guia de Frases Prontas"; font-size: 8pt; color: #8C9AA8; font-family: 'Helvetica', Arial, sans-serif; }
+    @bottom-center { content: "Página " counter(page); font-size: 8pt; color: #8C9AA8; font-family: 'Helvetica', Arial, sans-serif; }
+  }
+  @page gfcover { margin: 0; @top-right { content: none; } @bottom-center { content: none; } }
+  @page gfnofooter { margin: 1.7cm 2cm 1.9cm 2cm; @bottom-center { content: none; } }
+  @page gfdivider { margin: 0; @top-right { content: none; } @bottom-center { content: none; } }
+  @page gftable { margin: 1.7cm 2cm 1.9cm 2cm; @top-right { content: "Guia de Frases Prontas"; font-size: 8pt; color: #8C9AA8; font-family: 'Helvetica', Arial, sans-serif; } @bottom-center { content: "Página " counter(page); font-size: 8pt; color: #8C9AA8; font-family: 'Helvetica', Arial, sans-serif; } }
+
+  * { box-sizing: border-box; }
+  body { font-family: 'Helvetica', Arial, sans-serif; color: #444444; font-size: 10.5pt; line-height: 1.42; margin: 0; }
+
+  .gf-cover-page { page: gfcover; margin: 0; padding: 0; width: 21cm; height: 29.7cm; overflow: hidden; }
+  .gf-cover-page img { width: 100%; height: 100%; display: block; object-fit: cover; }
+
+  .gf-fm { page: gfnofooter; }
+  .gf-fm h1.booktitle { font-size: 24pt; color: #1B3B57; margin: 0 0 2px 0; }
+  .gf-fm .subtitle-line { font-size: 12pt; color: #1690A8; font-style: italic; margin-bottom: 16px; }
+  .gf-fm h2 { background: #1B3B57; color: #fff; padding: 6px 12px; font-size: 12pt; border-radius: 3px; margin: 14px 0 4px 0; }
+  .gf-fm h2 .en { display: block; font-weight: normal; font-style: italic; font-size: 8.5pt; color: #8fc4ec; margin-top: 1px; }
+  .gf-fm p { margin: 0 0 8px 0; }
+  .gf-fm ul { margin: 4px 0 10px 0; padding-left: 20px; }
+  .gf-fm li { margin-bottom: 5px; }
+  .gf-legal-page { page-break-after: always; }
+  .gf-legal-en { font-style: italic; color: #97A6B5; font-size: 8.5pt; margin-top: 10px; }
+
+  
+  .gf-divider-page {
+    page: gfdivider;
+    page-break-before: always;
+    color: #fff;
+    width: 21cm; height: 29.7cm;
+    padding: 3.4cm 2.4cm;
+    box-sizing: border-box;
+  }
+  .gf-dtop { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
+  .gf-dtop img { width: 64px; height: 64px; opacity: 0.92; }
+  .gf-eyebrow { color: #EAF3FA; letter-spacing: 3px; font-weight: bold; font-size: 11pt; opacity: 0.85; }
+  .gf-divider-page h1 { font-size: 32pt; margin: 10px 0 2px 0; }
+  .gf-nameEn { font-style: italic; color: #EAF3FA; font-size: 15pt; margin-bottom: 10px; opacity: 0.92; }
+  .gf-tagline { font-style: italic; color: #EAF3FA; font-size: 13pt; opacity: 0.85; max-width: 14cm; }
+
+  .gf-table-page { page: gftable; page-break-before: always; }
+  .gf-phrase-table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+  .gf-phrase-table th { background: #1B3B57; color: #fff; text-align: left; padding: 7px 10px; font-size: 9.5pt; }
+  .gf-phrase-table td { padding: 7px 10px; border-bottom: 1px solid #E3E9EF; vertical-align: middle; }
+  .gf-phrase-table tr:nth-child(even) td { background: #F5F9FC; }
+  .gf-phrase-table .gf-en { font-weight: bold; color: #1B3B57; width: 38%; }
+  .gf-phrase-table .gf-pt { color: #444444; width: 36%; }
+  .gf-phrase-table .gf-audio { width: 26%; }
+  .gf-phrase-table .gf-audio .audio-link { margin: 0; }
+  .gf-phrase-table .gf-audio .audio-link a { padding: 3px 11px; font-size: 9pt; }
+
+  .audio-link { margin: 0; }
+  .audio-link a { display: inline-block; background: #1B3B57; color: #fff; text-decoration: none; padding: 5px 12px; border-radius: 14px; font-size: 9.5pt; font-weight: bold; }
+
+  .gf-intro { }
+  .gf-intro h1 { font-size: 24pt; color: #1B3B57; margin-bottom: 2px; }
+  .gf-intro .h1en { font-style: italic; color: #1690A8; font-size: 12pt; margin-bottom: 14px; }
+  .gf-intro p { margin: 0 0 9px 0; font-size: 10.5pt; }
+  .gf-intro ul { margin: 6px 0 14px 0; padding-left: 20px; }
+  .gf-intro li { margin-bottom: 6px; }
+  .gf-intro .gf-audio-demo { margin-top: 4px; }
+
+</style>
+</head>
+<body>
+<div class="gf-cover-page"><img src="file:///home/user/Claude/ebook/assets/cover-guia-frases.png"></div>
+<div class="gf-fm gf-intro">
+    <h1 class="booktitle">Guia de Frases Prontas</h1>
+    <div class="subtitle-line">Ready-to-Use Phrases Guide</div>
+
+    <h2>Como usar este guia<span class="en">How to use this guide</span></h2>
+    <p>Este é um guia enxuto, direto ao ponto: <b>75 frases prontas em inglês</b>, organizadas em <b>5 capítulos</b> por situação (reuniões, entrevistas, small talk, negociação e atendimento). Para cada frase você encontra três colunas: a frase em inglês, a tradução em português e um botão de áudio.</p>
+    <p><b>Clique no botão &#9654; Ouvir</b> ao lado de qualquer frase para abrir o áudio com a pronúncia em inglês. No PDF e no Word, esse botão é um link clicável: basta tocar ou clicar nele para abrir o arquivo de áudio no seu navegador ou tocador padrão e ouvir a frase sendo falada.</p>
+    <ul>
+      <li>Leia a frase em inglês e a tradução em português lado a lado.</li>
+      <li>Clique no áudio e repita em voz alta, imitando a pronúncia.</li>
+      <li>Leve este guia para sua próxima reunião, entrevista ou conversa em inglês — é rápido de consultar na hora H.</li>
+    </ul>
+    <p class="gf-audio-demo">Este material complementa o e-book <b>English Speaking Practice</b>, da Lumos Social, mas funciona também sozinho, como consulta rápida.</p>
+  </div>
+<div class="gf-divider-page" id="gf-cap-1" style="background:#2E86C1;">
+    <div class="gf-dtop">
+      <img src="file:///home/user/Claude/ebook/assets/icons/guia-frases/meeting.png">
+      <div class="gf-eyebrow">CAPÍTULO 1 DE 5 · CHAPTER 1 OF 5</div>
+    </div>
+    <h1>Reuniões e Apresentações</h1>
+    <div class="gf-nameEn">Meetings & Presentations</div>
+    <div class="gf-tagline">Conduza, participe e encerre reuniões em inglês com confiança.</div>
+  </div>
+<div class="gf-table-page">
+    <table class="gf-phrase-table">
+      <tr><th>English Phrase</th><th>Tradução (PT)</th><th>Áudio</th></tr>
+      <tr>
+      <td class="gf-en">Let's get started.</td>
+      <td class="gf-pt">Vamos começar.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1BVMXgSu-7rYcLNysskZ39Qs_uN__6eMf/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Thanks everyone for joining today.</td>
+      <td class="gf-pt">Obrigado a todos por participarem hoje.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1E-bBjjt3r2NGrxk3VvUdlRhZiJ1E_pGs/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's go over the agenda.</td>
+      <td class="gf-pt">Vamos revisar a pauta.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1IAeU2RKt9TeJwCJ-3i_fhTMTrEXnueBl/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Could you walk us through the numbers?</td>
+      <td class="gf-pt">Você poderia nos explicar os números?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1yw19rICSYrGitwfKICkNS3tv-ykd-lo2/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">That's a great point.</td>
+      <td class="gf-pt">Esse é um ótimo ponto.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1irip9hQT6S5IC9uVvufdX6EryfvlHcCZ/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let me build on what you just said.</td>
+      <td class="gf-pt">Deixa eu complementar o que você acabou de dizer.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1qJeQBf5CjYkdvs4U5229CZmmzuBE1-5V/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Can we circle back to that later?</td>
+      <td class="gf-pt">Podemos voltar a esse assunto depois?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/13YVuKJevRvIOpH7BkXqTIS7zjgShAjVX/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I see it a bit differently.</td>
+      <td class="gf-pt">Eu vejo isso de um jeito um pouco diferente.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1HIVxKvuJ4DVqpVZzZVQLsCCpHWWwjur4/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">To summarize what we've covered...</td>
+      <td class="gf-pt">Para resumir o que vimos...</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1injYqZYlHW4P80_CcLFEZNNAaoDmmP6C/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What are the next steps?</td>
+      <td class="gf-pt">Quais são os próximos passos?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1KjzzMYchnPMhV7xgyKumIuix1csqh_XC/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'll send the follow-up notes by email.</td>
+      <td class="gf-pt">Vou mandar o resumo por e-mail.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1ji0IrbZwrpNaz_5Lj05gCYu0yQ4SxKQ3/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Does anyone have questions before we wrap up?</td>
+      <td class="gf-pt">Alguém tem perguntas antes de encerrarmos?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/191uj8OwydvvNqrlYS_GFaEx5WzKHtL60/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Sorry, could you repeat that?</td>
+      <td class="gf-pt">Desculpa, você pode repetir?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1GccybLT0BVa0UDdJker2wphwGPMGXHJ0/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'm not sure I follow — could you clarify?</td>
+      <td class="gf-pt">Não tenho certeza se entendi — pode esclarecer?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/108elTM29pvCVF8edcvJTDe3wwVNJWSXH/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's touch base again next week.</td>
+      <td class="gf-pt">Vamos nos falar de novo semana que vem.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1AW4VmhNpfRFQ6cIMxoXp3hoE0WQN0tsy/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr>
+    </table>
+  </div>
+<div class="gf-divider-page" id="gf-cap-2" style="background:#1690A8;">
+    <div class="gf-dtop">
+      <img src="file:///home/user/Claude/ebook/assets/icons/guia-frases/interview.png">
+      <div class="gf-eyebrow">CAPÍTULO 2 DE 5 · CHAPTER 2 OF 5</div>
+    </div>
+    <h1>Entrevistas de Emprego</h1>
+    <div class="gf-nameEn">Job Interviews</div>
+    <div class="gf-tagline">Fale sobre sua trajetória e conquiste a vaga em inglês.</div>
+  </div>
+<div class="gf-table-page">
+    <table class="gf-phrase-table">
+      <tr><th>English Phrase</th><th>Tradução (PT)</th><th>Áudio</th></tr>
+      <tr>
+      <td class="gf-en">Tell me a bit about yourself.</td>
+      <td class="gf-pt">Me conta um pouco sobre você.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1XoMfpCz9r5BLosizbUkjtbzS1j3d9TR4/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'm really excited about this opportunity.</td>
+      <td class="gf-pt">Estou bem animado com essa oportunidade.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/133Gk_KxVyeZOmEM4n6DT1ZZAYwJPAetB/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What drew you to this role?</td>
+      <td class="gf-pt">O que te atraiu para essa vaga?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/16nXYiJFrNY2Z5gGs-VNX4m0nyJZbZXRv/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'd say my biggest strength is...</td>
+      <td class="gf-pt">Eu diria que meu maior ponto forte é...</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1QqU-4nmlAq2lKpE2CevDbvhpXnVpH3T7/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">One area I'm working on is...</td>
+      <td class="gf-pt">Uma área que estou trabalhando para melhorar é...</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1kySQoP2wlCoPY1WsZOP89QWdGNtND26z/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">In my last role, I was responsible for...</td>
+      <td class="gf-pt">No meu último cargo, eu era responsável por...</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1CAiSLs1N6M_BYeDZ5Ll-viaCW-T9HzAz/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I thrive in fast-paced environments.</td>
+      <td class="gf-pt">Eu me adapto bem a ambientes dinâmicos.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/10YoLyZxIT9o-IAohUDgSodBDxicKTc9t/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What does success look like in this position?</td>
+      <td class="gf-pt">Como é o sucesso nessa posição?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1fCQM5CQTL3q-mcfBRFfWk2_vlnI3zwsi/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'm a quick learner.</td>
+      <td class="gf-pt">Eu aprendo rápido.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Mpqn8w7tZ0LYkM8JOHUfGZUDOlYf0vRP/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Where do you see this role evolving?</td>
+      <td class="gf-pt">Como você vê essa função evoluindo?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1GbSJnGxXAQQxMtvf3nDNQB4-ZvhLmyZ5/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'd welcome the chance to grow here.</td>
+      <td class="gf-pt">Eu adoraria ter a chance de crescer aqui.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1vokT9zA7oTUKCyF2QAmNraP_jfB_bB9G/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What are the next steps in the process?</td>
+      <td class="gf-pt">Quais são os próximos passos do processo?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1sGwF-wnAJ-scig74pL-GnmCOEobd38ZE/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I work well under pressure.</td>
+      <td class="gf-pt">Eu trabalho bem sob pressão.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1lWLrrx6leiD1mVce-JlZmzmAwxRbNf8X/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Can you tell me about the company culture?</td>
+      <td class="gf-pt">Você pode me falar sobre a cultura da empresa?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1EsyV0uAVOEJm2il6yMzALcy52skz6Lht/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Looking forward to hearing from you.</td>
+      <td class="gf-pt">Fico no aguardo do retorno de vocês.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Eoj6i09J9p5CEn28i6orKAozN1E06oGF/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr>
+    </table>
+  </div>
+<div class="gf-divider-page" id="gf-cap-3" style="background:#7D5BA6;">
+    <div class="gf-dtop">
+      <img src="file:///home/user/Claude/ebook/assets/icons/guia-frases/networking.png">
+      <div class="gf-eyebrow">CAPÍTULO 3 DE 5 · CHAPTER 3 OF 5</div>
+    </div>
+    <h1>Small Talk e Networking</h1>
+    <div class="gf-nameEn">Small Talk & Networking</div>
+    <div class="gf-tagline">Quebre o gelo e construa conexões reais em inglês.</div>
+  </div>
+<div class="gf-table-page">
+    <table class="gf-phrase-table">
+      <tr><th>English Phrase</th><th>Tradução (PT)</th><th>Áudio</th></tr>
+      <tr>
+      <td class="gf-en">How's it going?</td>
+      <td class="gf-pt">Como vai?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Wnmrj0WNPMMwmdRaSZxmPT6KuVGZIscE/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Long time no see!</td>
+      <td class="gf-pt">Quanto tempo!</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1kltOe8RYKO0ZM5OI4bficmmPa30Xr7TW/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What do you do for a living?</td>
+      <td class="gf-pt">O que você faz da vida?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1aB5CZCpq7pW5jmjCw_l7A4Layrl4rQOB/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">How was your weekend?</td>
+      <td class="gf-pt">Como foi seu fim de semana?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1AQ0HEqlEoaVHXDNFWBNfnQDND9pQvGX6/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What brought you here today?</td>
+      <td class="gf-pt">O que te trouxe aqui hoje?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1TWOhajZXsZ8121ebsEkK-EuimKgkWXwG/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">It's a pleasure to meet you.</td>
+      <td class="gf-pt">É um prazer te conhecer.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Yt_VT_2PvrH_SGdaYtfEE9zceKyDy-Sl/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Small world!</td>
+      <td class="gf-pt">O mundo é pequeno!</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1cPcwZRM677x_v5-iD_oc6Q8BAZBDud_V/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I've heard great things about your company.</td>
+      <td class="gf-pt">Já ouvi falar muito bem da sua empresa.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1q8uLDX0zOIUeE7numWee7wywPs1em8_r/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's keep in touch.</td>
+      <td class="gf-pt">Vamos manter contato.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1kDhqqIRG6GzyoNl_MSH-LCms--f7HA9w/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Can I get your contact info?</td>
+      <td class="gf-pt">Posso pegar seu contato?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1xQQ9z6ADE5Hn3ULjPOfajmgcYxh-3Znl/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'd love to grab coffee sometime.</td>
+      <td class="gf-pt">Eu adoraria tomar um café com você algum dia.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1t-30wWsD3FpzAj-gV7MVdNVKNbbslSP1/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">That sounds really interesting.</td>
+      <td class="gf-pt">Isso parece bem interessante.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1sSnsbSKAMAfD5TPJ59-vpxH3DGdYv3k0/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">What line of work are you in?</td>
+      <td class="gf-pt">Em que área você trabalha?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1SdPTLArVpLEjvGXdDuh97DUde8Z1q7OI/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's connect on LinkedIn.</td>
+      <td class="gf-pt">Vamos nos conectar no LinkedIn.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/10wmbsbeK_xlbGDsbbGnuo26u6-4DJuVT/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">It was nice chatting with you.</td>
+      <td class="gf-pt">Foi bom bater um papo com você.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1u-eTycsb17RN3f_L4SmIyWZdnxhTxzAy/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr>
+    </table>
+  </div>
+<div class="gf-divider-page" id="gf-cap-4" style="background:#B4483A;">
+    <div class="gf-dtop">
+      <img src="file:///home/user/Claude/ebook/assets/icons/guia-frases/negotiation.png">
+      <div class="gf-eyebrow">CAPÍTULO 4 DE 5 · CHAPTER 4 OF 5</div>
+    </div>
+    <h1>Negociação e Feedback</h1>
+    <div class="gf-nameEn">Negotiation & Feedback</div>
+    <div class="gf-tagline">Defenda posições, negocie termos e dê feedback com clareza.</div>
+  </div>
+<div class="gf-table-page">
+    <table class="gf-phrase-table">
+      <tr><th>English Phrase</th><th>Tradução (PT)</th><th>Áudio</th></tr>
+      <tr>
+      <td class="gf-en">I'd like to propose a different approach.</td>
+      <td class="gf-pt">Eu gostaria de propor uma abordagem diferente.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1bxec9_mgrALqKR4MmcsfavFzen33VmdA/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Is there any flexibility on the price?</td>
+      <td class="gf-pt">Existe alguma flexibilidade no preço?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1IhXOEqdrbb-ZFrhgoFiF7619_SCT4khj/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's find a middle ground.</td>
+      <td class="gf-pt">Vamos encontrar um meio-termo.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1uJvgjHnICeZF1PWMkGPH9rB0vIRCgLax/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I hear what you're saying, but...</td>
+      <td class="gf-pt">Eu entendo o que você está dizendo, mas...</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1rJtP409lgsjSScBwIIVA0wDEahCaM_tN/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Can we revisit the terms?</td>
+      <td class="gf-pt">Podemos revisar os termos?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1nr31DVbioAXd16ouPdHX2qGSWwj7CkvE/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">That's outside of our budget.</td>
+      <td class="gf-pt">Isso está fora do nosso orçamento.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Vbr50Z10J70tNPI8E9acEQtbMyvPRUn3/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'd need to check with my team first.</td>
+      <td class="gf-pt">Eu precisaria confirmar com meu time antes.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Oei5VXMWI_J3DSTktF47key_FQcOvG66/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's put this in writing.</td>
+      <td class="gf-pt">Vamos colocar isso por escrito.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/16r5fb5FWYDsp29bSOMkeQxDkYP2QBsFV/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Can I offer some feedback?</td>
+      <td class="gf-pt">Posso dar um feedback?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1h34epQuw6xgjFeZbOe_ehbXaCXSFQ6b_/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">One thing I'd suggest is...</td>
+      <td class="gf-pt">Uma coisa que eu sugeriria é...</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1lG0VpRK4gT-mynhcOVL2F5B9__6vrTX6/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">You did a great job on this.</td>
+      <td class="gf-pt">Você fez um ótimo trabalho nisso.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/19roRPp8o7XB2xdI_uYWP42gDX-3d1Bkh/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">There's room for improvement here.</td>
+      <td class="gf-pt">Tem espaço para melhorar aqui.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1h7REYtcIH65lcOXkYN1cJcoFiFetHfok/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Thanks for being open to feedback.</td>
+      <td class="gf-pt">Obrigado por estar aberto a feedback.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1aRWP2PDszVkyTvmDM8fFLOBHX97LtyUD/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'm open to other options.</td>
+      <td class="gf-pt">Estou aberto a outras opções.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1xUnGu-mhWHCkW57xtcuhbRTP5oLyf7vR/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">That works for me.</td>
+      <td class="gf-pt">Isso funciona para mim.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1KV_TEMsLVF2lnP_hTrw22A7z-F3nQuwt/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr>
+    </table>
+  </div>
+<div class="gf-divider-page" id="gf-cap-5" style="background:#178A6D;">
+    <div class="gf-dtop">
+      <img src="file:///home/user/Claude/ebook/assets/icons/guia-frases/service.png">
+      <div class="gf-eyebrow">CAPÍTULO 5 DE 5 · CHAPTER 5 OF 5</div>
+    </div>
+    <h1>Atendimento e Encerramento de Conversas</h1>
+    <div class="gf-nameEn">Customer Service & Closing Conversations</div>
+    <div class="gf-tagline">Atenda bem, resolva problemas e encerre qualquer conversa com classe.</div>
+  </div>
+<div class="gf-table-page">
+    <table class="gf-phrase-table">
+      <tr><th>English Phrase</th><th>Tradução (PT)</th><th>Áudio</th></tr>
+      <tr>
+      <td class="gf-en">How can I help you today?</td>
+      <td class="gf-pt">Como posso te ajudar hoje?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1gMfTjldzjrt_NGFPKqH3A5U6niF5ffWu/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I completely understand your concern.</td>
+      <td class="gf-pt">Eu entendo completamente sua preocupação.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1MW-OMBsLGS_dqdI_Mzc0bW-h3yeYUOXg/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let me look into that for you.</td>
+      <td class="gf-pt">Deixa eu verificar isso para você.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1CL_VBaLvPxIUdMThDQtJB_0-UFwlpRa8/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I apologize for the inconvenience.</td>
+      <td class="gf-pt">Peço desculpas pelo transtorno.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/15VacZm6MfCi738UtJ1opAC2AjInZeg69/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">We'll get this sorted out right away.</td>
+      <td class="gf-pt">Vamos resolver isso agora mesmo.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Gee9yuaa57zJwu079tjSeA5J1KVanSBZ/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Is there anything else I can help with?</td>
+      <td class="gf-pt">Tem mais alguma coisa que eu possa ajudar?</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1MyTDES4s3tB7GPkN7QlohkxO5lRbghed/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Thank you for your patience.</td>
+      <td class="gf-pt">Obrigado pela paciência.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1yCAqoC4kC9X61D4yoAFWM6Sc_07oJofW/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">I'll follow up with you shortly.</td>
+      <td class="gf-pt">Vou te dar um retorno em breve.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1Nm8GRFiHZjHIXhJqsAaP9eEp9Kbe4guv/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">We value your feedback.</td>
+      <td class="gf-pt">Valorizamos o seu feedback.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1W7q5DQL1PFv9gjpQZVX1DMR0jsnGD9Mq/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Rest assured, we're on it.</td>
+      <td class="gf-pt">Pode ficar tranquilo, estamos cuidando disso.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1qh2iRHafsNsSumRCWlY8VG-i0i_4b_lW/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">It was a pleasure speaking with you.</td>
+      <td class="gf-pt">Foi um prazer falar com você.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/15KwRSuxsu2NsKTvfIYi5t0TXadqNbme-/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Let's wrap up here.</td>
+      <td class="gf-pt">Vamos encerrar por aqui.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1mbepkYg3tEDI42Vedp3v_7ixFh0icnSN/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Feel free to reach out anytime.</td>
+      <td class="gf-pt">Fique à vontade para entrar em contato quando quiser.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1z8r4HwlV7pz4POYYubBjEbMVu0YF_YgC/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Take care, and talk soon.</td>
+      <td class="gf-pt">Se cuida, falamos em breve.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/19Gy2xrmnxOBjpDpKa7hrsUybeAY4FDnE/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr><tr>
+      <td class="gf-en">Have a wonderful rest of your day.</td>
+      <td class="gf-pt">Tenha um ótimo resto de dia.</td>
+      <td class="gf-audio"><p class="audio-link"><a href="https://drive.google.com/file/d/1841oP60IkQqMVZvWaMumfBwNVhd9RiNn/view?usp=drivesdk">&#9654; Ouvir</a></p></td>
+    </tr>
+    </table>
+  </div>
+<div class="gf-fm gf-legal-page">
+    <h2>Direitos Autorais e Contato<span class="en">Copyright and Contact</span></h2>
+    <p><b>Guia de Frases Prontas</b> &nbsp;·&nbsp; Ready-to-Use Phrases Guide</p>
+    <p>© 2026 Lumos Social. Todos os direitos reservados.</p>
+    <p>Este material é protegido por direitos autorais. É proibida a reprodução, distribuição ou revenda deste conteúdo, total ou parcial, sem autorização prévia por escrito de Lumos Social.</p>
+    <p><b>Contato e suporte:</b> contato.lumossocial@gmail.com</p>
+    <p><b>Garantia:</b> você tem 7 (sete) dias corridos a partir da data da compra para solicitar o reembolso integral, sem necessidade de justificativa, conforme o direito de arrependimento previsto no art. 49 do Código de Defesa do Consumidor para compras realizadas fora do estabelecimento comercial. Basta entrar em contato pelo e-mail acima.</p>
+    <p><b>Sobre os áudios:</b> os arquivos de áudio deste material são gerados por voz sintética (text-to-speech), e não por um locutor humano. A pronúncia é tecnicamente correta e útil para o treino de listening, mas o tom é mais mecânico do que o de uma voz humana nativa.</p>
+    <p class="gf-legal-en">© 2026 Lumos Social. All rights reserved. Reproduction, distribution or resale of this material, in whole or in part, without prior written authorization from Lumos Social is prohibited. Support: contato.lumossocial@gmail.com. Refund: full refund within 7 days of purchase, no questions asked. About the audio: the audio files are generated with synthetic text-to-speech voice, not a human narrator; pronunciation is accurate but the tone is more mechanical than a native human voice.</p>
+  </div>
+</body>
+</html>

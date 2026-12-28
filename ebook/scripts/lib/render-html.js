@@ -234,4 +234,4 @@ ${renderChapterBody(theme, guide, criteria, { pageBreak: false })}
 `;
 }
 
-module.exports = { renderChapterHtml, renderChapterBody, chapterCss, esc, iconPath };
+module.exports = { renderChapterHtml, renderChapterBody, chapterCss, esc, iconPath, audioLink };
