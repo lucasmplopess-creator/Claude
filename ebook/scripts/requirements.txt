@@ -1,0 +1,4 @@
+# weasyprint>=66 has a regression where target-counter(attr(href), page)
+# resolves to 0 instead of the real page number (breaks the Sumário and
+# block-divider mini-TOCs in build_master_html.js). Pin <=65.1 until fixed upstream.
+weasyprint==65.1
