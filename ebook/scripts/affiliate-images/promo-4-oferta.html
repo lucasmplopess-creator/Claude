@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'BigShoulders'; src: url('../../assets/fonts/BigShoulders-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'Outfit'; src: url('../../assets/fonts/Outfit-Bold.ttf'); font-weight: 700; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+
+  body {
+    position: relative;
+    background: linear-gradient(180deg, #081733 0%, #0E2864 30%, #16388B 55%, #1C4CB0 78%, #2A5FC4 100%);
+    font-family: 'WorkSans', sans-serif;
+  }
+
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, rgba(72,124,214,0.35) 0%, rgba(8,23,51,0) 55%); }
+
+  .eyebrow {
+    position: absolute; top: 80px; left: 60px; right: 60px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 700; letter-spacing: 5px; font-size: 21px;
+    color: #CBDCFA; text-transform: uppercase;
+  }
+
+  .headline {
+    position: absolute; top: 152px; left: 90px; right: 90px; text-align: center;
+    font-family: 'BigShoulders'; font-weight: 700; color: #FFFFFF;
+    font-size: 56px; line-height: 1.1;
+    text-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  }
+
+  .price {
+    position: absolute; top: 280px; left: 0; right: 0; text-align: center;
+    font-family: 'Outfit'; font-weight: 700; color: #FFFFFF;
+    font-size: 150px; line-height: 1;
+    text-shadow: 0 10px 26px rgba(0,0,0,0.4);
+  }
+
+  .pricesub {
+    position: absolute; top: 460px; left: 140px; right: 140px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 400; font-size: 27px; color: #F2F6FF;
+  }
+
+  .badge {
+    position: absolute; top: 550px; left: 50%; transform: translateX(-50%);
+    background: linear-gradient(180deg, #E23B3B 0%, #C8102E 100%);
+    color: #fff; padding: 18px 36px; border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 10px 24px rgba(200,16,46,0.45);
+    font-family: 'WorkSans'; font-weight: 700; font-size: 23px; letter-spacing: 0.3px; text-transform: uppercase;
+  }
+
+  .includes {
+    position: absolute; top: 660px; left: 140px; right: 140px; text-align: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 20px;
+    padding: 28px 24px;
+    font-family: 'WorkSans'; font-weight: 700; font-size: 25px; color: #FFFFFF; letter-spacing: 0.2px;
+  }
+
+  .cta {
+    position: absolute; top: 850px; left: 50%; transform: translateX(-50%);
+    background: linear-gradient(180deg, #E23B3B 0%, #C8102E 100%);
+    color: #fff; padding: 26px 58px; border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 14px 30px rgba(200,16,46,0.45);
+    font-family: 'WorkSans'; font-weight: 700; font-size: 31px; letter-spacing: 0.3px;
+  }
+
+  .footer {
+    position: absolute; bottom: 60px; left: 90px; right: 90px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 400; font-size: 20px; color: #B9CBEF;
+  }
+</style>
+</head>
+<body>
+  <div class="vignette"></div>
+
+  <div class="eyebrow">English Speaking Practice</div>
+
+  <div class="headline">Acesso completo por</div>
+
+  <div class="price">R$49,90</div>
+
+  <div class="pricesub">pagamento único &middot; PDF liberado na hora</div>
+
+  <div class="badge">Garantia incondicional de 7 dias</div>
+
+  <div class="includes">104 temas &middot; 416 áudios &middot; 7 etapas por tema</div>
+
+  <div class="cta">Quero começar hoje</div>
+
+  <div class="footer">Lumos Social</div>
+</body>
+</html>

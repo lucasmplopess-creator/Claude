@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'BigShoulders'; src: url('../../assets/fonts/BigShoulders-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Italic.ttf'); font-weight: 400; font-style: italic; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+
+  body {
+    position: relative;
+    background: linear-gradient(180deg, #081733 0%, #0E2864 30%, #16388B 55%, #1C4CB0 78%, #2A5FC4 100%);
+    font-family: 'WorkSans', sans-serif;
+  }
+
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, rgba(72,124,214,0.35) 0%, rgba(8,23,51,0) 55%); }
+
+  .headline {
+    position: absolute; top: 76px; left: 90px; right: 90px; text-align: center;
+    font-family: 'BigShoulders'; font-weight: 700; color: #FFFFFF;
+    font-size: 54px; line-height: 1.12;
+    text-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  }
+
+  .panels {
+    position: absolute; top: 290px; left: 90px; right: 90px; bottom: 150px;
+    display: flex; flex-direction: column; gap: 30px;
+  }
+  .panel { flex: 1; border-radius: 26px; padding: 36px 42px; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+  .panel.antes {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+  }
+  .panel.depois {
+    background: linear-gradient(135deg, #C8102E 0%, #16388B 100%);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  }
+  .tag { font-family: 'WorkSans'; font-weight: 700; font-size: 20px; letter-spacing: 3px; text-transform: uppercase; }
+  .panel.antes .tag { color: #8CA0C9; }
+  .panel.depois .tag { color: #FFD9DD; }
+  .quote { font-family: 'WorkSans'; font-style: italic; font-weight: 400; font-size: 34px; line-height: 1.35; }
+  .panel.antes .quote { color: #9FB1D6; }
+  .panel.depois .quote { color: #FFFFFF; font-weight: 700; }
+
+  .footer {
+    position: absolute; bottom: 70px; left: 90px; right: 90px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 700; font-size: 25px; letter-spacing: 0.6px; color: #CBDCFA;
+  }
+</style>
+</head>
+<body>
+  <div class="vignette"></div>
+
+  <div class="headline">Do piloto automático pra conversa com argumento.</div>
+
+  <div class="panels">
+    <div class="panel antes">
+      <div class="tag">Antes</div>
+      <div class="quote">&ldquo;I'm fine, I work in marketing.&rdquo;</div>
+    </div>
+    <div class="panel depois">
+      <div class="tag">Depois</div>
+      <div class="quote">&ldquo;I'd say my biggest strength is turning data into decisions the team can act on.&rdquo;</div>
+    </div>
+  </div>
+
+  <div class="footer">English Speaking Practice &middot; 104 temas</div>
+</body>
+</html>

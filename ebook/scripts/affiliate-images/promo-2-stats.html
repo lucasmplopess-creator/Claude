@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'BigShoulders'; src: url('../../assets/fonts/BigShoulders-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'Outfit'; src: url('../../assets/fonts/Outfit-Bold.ttf'); font-weight: 700; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+
+  body {
+    position: relative;
+    background: linear-gradient(180deg, #081733 0%, #0E2864 30%, #16388B 55%, #1C4CB0 78%, #2A5FC4 100%);
+    font-family: 'WorkSans', sans-serif;
+  }
+
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, rgba(72,124,214,0.35) 0%, rgba(8,23,51,0) 55%); }
+
+  .eyebrow {
+    position: absolute; top: 74px; left: 60px; right: 60px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 700; letter-spacing: 5px; font-size: 21px;
+    color: #CBDCFA; text-transform: uppercase;
+  }
+
+  .headline {
+    position: absolute; top: 140px; left: 90px; right: 90px; text-align: center;
+    font-family: 'BigShoulders'; font-weight: 700; color: #FFFFFF;
+    font-size: 58px; line-height: 1.08;
+    text-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  }
+
+  .grid {
+    position: absolute; top: 320px; left: 110px; right: 110px; bottom: 230px;
+    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
+    gap: 26px;
+  }
+  .cell {
+    background: linear-gradient(180deg, #0E2B63 0%, #0A2354 100%);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 26px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+    box-shadow: 0 16px 34px rgba(0,0,0,0.3);
+  }
+  .cell .num { font-family: 'Outfit'; font-weight: 700; font-size: 84px; color: #FFFFFF; line-height: 1; }
+  .cell .lbl { font-family: 'WorkSans'; font-weight: 700; font-size: 23px; color: #B9CBEF; letter-spacing: 0.6px; text-transform: uppercase; text-align: center; }
+
+  .footer {
+    position: absolute; bottom: 90px; left: 110px; right: 110px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 700; font-size: 29px; letter-spacing: 0.6px; color: #E5273A;
+  }
+</style>
+</head>
+<body>
+  <div class="vignette"></div>
+
+  <div class="eyebrow">English Speaking Practice</div>
+
+  <div class="headline">Tudo isso em um único material:</div>
+
+  <div class="grid">
+    <div class="cell"><div class="num">104</div><div class="lbl">temas profissionais</div></div>
+    <div class="cell"><div class="num">13</div><div class="lbl">blocos temáticos</div></div>
+    <div class="cell"><div class="num">416</div><div class="lbl">áudios de prática</div></div>
+    <div class="cell"><div class="num">7</div><div class="lbl">etapas guiadas por tema</div></div>
+  </div>
+
+  <div class="footer">Protocolo estruturado. Sem enrolação.</div>
+</body>
+</html>

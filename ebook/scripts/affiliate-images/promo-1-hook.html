@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'BigShoulders'; src: url('../../assets/fonts/BigShoulders-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Italic.ttf'); font-weight: 400; font-style: italic; }
+  @font-face { font-family: 'Outfit'; src: url('../../assets/fonts/Outfit-Bold.ttf'); font-weight: 700; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+
+  body {
+    position: relative;
+    background: linear-gradient(180deg, #081733 0%, #0E2864 30%, #16388B 55%, #1C4CB0 78%, #2A5FC4 100%);
+    font-family: 'WorkSans', sans-serif;
+  }
+
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, rgba(72,124,214,0.35) 0%, rgba(8,23,51,0) 55%); }
+
+  .eyebrow {
+    position: absolute; top: 64px; left: 60px; right: 60px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 700; letter-spacing: 5px; font-size: 21px;
+    color: #CBDCFA; text-transform: uppercase;
+  }
+
+  .headline {
+    position: absolute; top: 150px; left: 78px; right: 78px; text-align: center;
+    font-family: 'BigShoulders'; font-weight: 700; color: #FFFFFF;
+    font-size: 72px; line-height: 1.05; letter-spacing: 0.5px;
+    text-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  }
+  .headline .accent { color: #E5273A; }
+
+  .subtext {
+    position: absolute; top: 352px; left: 150px; right: 150px; text-align: center;
+    font-family: 'WorkSans'; font-weight: 400; font-size: 29px; line-height: 1.45; color: #F2F6FF;
+  }
+
+  .mock {
+    position: absolute; top: 490px; left: 50%;
+    transform: translateX(-50%) rotate(-7deg);
+    width: 290px;
+    filter: drop-shadow(0 30px 46px rgba(0,0,0,0.5));
+  }
+  .mock img { display: block; width: 100%; border-radius: 6px; }
+
+  .cta {
+    position: absolute; top: 960px; left: 50%; transform: translateX(-50%);
+    background: linear-gradient(180deg, #E23B3B 0%, #C8102E 100%);
+    color: #fff; padding: 24px 52px; border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 14px 30px rgba(200,16,46,0.45);
+    font-family: 'WorkSans'; font-weight: 700; font-size: 29px; letter-spacing: 0.3px;
+  }
+</style>
+</head>
+<body>
+  <div class="vignette"></div>
+
+  <div class="eyebrow">English Speaking Practice</div>
+
+  <div class="headline">Você lê e entende inglês.<br>Mas na hora de falar, <span class="accent">trava?</span></div>
+
+  <div class="subtext">Um protocolo semanal pra sustentar qualquer conversa profissional em inglês.</div>
+
+  <div class="mock"><img src="../../assets/cover.png" alt=""></div>
+
+  <div class="cta">Quero destravar meu inglês</div>
+</body>
+</html>
