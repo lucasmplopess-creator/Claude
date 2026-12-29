@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'BigShoulders'; src: url('../../assets/fonts/BigShoulders-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'WorkSans'; src: url('../../assets/fonts/WorkSans-Italic.ttf'); font-weight: 400; font-style: italic; }
+  @font-face { font-family: 'Outfit'; src: url('../../assets/fonts/Outfit-Bold.ttf'); font-weight: 700; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; }
+
+  body {
+    position: relative;
+    background: linear-gradient(180deg, #081733 0%, #0E2864 30%, #16388B 55%, #1C4CB0 78%, #2A5FC4 100%);
+    font-family: 'WorkSans', sans-serif;
+  }
+
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 32%, rgba(72,124,214,0.35) 0%, rgba(8,23,51,0) 55%); }
+
+  .scene {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    opacity: 0;
+  }
+  .inner { display: flex; flex-direction: column; align-items: center; width: 100%; }
+
+  .eyebrow {
+    font-family: 'WorkSans'; font-weight: 700; letter-spacing: 6px; font-size: 26px;
+    color: #CBDCFA; text-transform: uppercase; margin-bottom: 36px; text-align: center;
+  }
+
+  .headline {
+    font-family: 'BigShoulders'; font-weight: 700; color: #FFFFFF;
+    font-size: 108px; line-height: 1.04; letter-spacing: 0.5px; text-align: center;
+    text-shadow: 0 10px 26px rgba(0,0,0,0.38); padding: 0 70px;
+  }
+  .headline .accent { color: #E5273A; }
+
+  .subtext {
+    font-family: 'WorkSans'; font-weight: 400; font-size: 42px; line-height: 1.45; color: #F2F6FF;
+    text-align: center; padding: 0 110px; margin-top: 40px;
+  }
+
+  .quote {
+    font-family: 'WorkSans'; font-style: italic; font-weight: 400; font-size: 52px; line-height: 1.4;
+    color: #FFFFFF; text-align: center; padding: 0 110px; margin-top: 30px;
+  }
+
+  .tag {
+    margin-top: 46px; background: linear-gradient(180deg, #E23B3B 0%, #C8102E 100%);
+    color: #fff; padding: 20px 44px; border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 14px 30px rgba(200,16,46,0.45);
+    font-family: 'WorkSans'; font-weight: 700; font-size: 34px; letter-spacing: 0.3px;
+  }
+
+  .wordmark {
+    font-family: 'BigShoulders'; font-weight: 700; color: #fff; text-align: center;
+    font-size: 96px; line-height: 1.02; padding: 0 60px; text-shadow: 0 10px 26px rgba(0,0,0,0.38);
+  }
+  .wordmark .accent { color: #E5273A; }
+  .cover-mock { width: 360px; margin: 52px 0 0; filter: drop-shadow(0 30px 50px rgba(0,0,0,0.5)); border-radius: 8px; }
+
+  .stat-list { display: flex; flex-direction: column; gap: 30px; margin-top: 54px; }
+  .stat-row {
+    display: flex; align-items: center; gap: 24px;
+    font-family: 'WorkSans'; font-weight: 700; font-size: 44px; color: #fff;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 16px; padding: 24px 40px; width: 860px;
+  }
+  .stat-row .n { font-family: 'Outfit'; font-weight: 700; color: #7FC4D6; min-width: 120px; text-align: right; }
+  .stat-row .chk {
+    flex: none; width: 46px; height: 46px; border-radius: 50%;
+    background: #E5273A; color: #fff; display: flex; align-items: center; justify-content: center;
+    font-size: 26px; font-weight: 700;
+  }
+
+  .price-wrap { display: flex; flex-direction: column; align-items: center; margin-top: 36px; }
+  .price-note { font-family: 'WorkSans'; font-weight: 700; font-size: 34px; color: #9FB0BE; letter-spacing: 1px; }
+  .price-value {
+    font-family: 'Outfit'; font-weight: 700; color: #fff; font-size: 190px; line-height: 1;
+    margin-top: 10px; text-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  }
+  .price-value .cur { font-size: 80px; vertical-align: super; margin-right: 6px; }
+  .guarantee {
+    margin-top: 44px; display: flex; align-items: center; gap: 14px;
+    font-family: 'WorkSans'; font-weight: 700; font-size: 34px; color: #CFE8EF;
+    background: rgba(127,196,214,0.14); border: 1px solid rgba(127,196,214,0.4);
+    padding: 18px 38px; border-radius: 999px;
+  }
+
+  .cta-headline {
+    font-family: 'BigShoulders'; font-weight: 700; color: #fff; font-size: 92px;
+    line-height: 1.08; text-align: center; padding: 0 90px; text-shadow: 0 10px 26px rgba(0,0,0,0.38);
+  }
+  .arrow { margin-top: 56px; font-size: 90px; color: #E5273A; }
+  .brand-small {
+    position: absolute; bottom: 70px; left: 0; right: 0; text-align: center;
+    font-family: 'WorkSans'; font-weight: 700; font-size: 28px; letter-spacing: 4px;
+    color: #7FA0C0; text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <div class="vignette"></div>
+
+  <!-- Scene 1: Hook -->
+  <div class="scene" id="s1">
+    <div class="inner">
+      <div class="eyebrow" id="s1-eyebrow">English Speaking Practice</div>
+      <div class="headline" id="s1-headline">Trava no <span class="accent">inglês?</span></div>
+      <div class="subtext" id="s1-sub">Você entende tudo, mas trava na hora de falar.</div>
+    </div>
+  </div>
+
+  <!-- Scene 2: Pain -->
+  <div class="scene" id="s2">
+    <div class="inner">
+      <div class="headline" id="s2-headline" style="font-size:76px;">Chega de só responder</div>
+      <div class="quote" id="s2-quote">"I'm fine, I work in marketing."</div>
+      <div class="tag" id="s2-tag">Isso não é mais suficiente</div>
+    </div>
+  </div>
+
+  <!-- Scene 3: Product reveal -->
+  <div class="scene" id="s3">
+    <div class="inner">
+      <div class="eyebrow" id="s3-eyebrow">Treino de Conversação</div>
+      <div class="wordmark" id="s3-wordmark">English<br>Speaking <span class="accent">Practice</span></div>
+      <img class="cover-mock" id="s3-cover" src="../../assets/cover.png" alt="">
+    </div>
+  </div>
+
+  <!-- Scene 4: What's inside -->
+  <div class="scene" id="s4">
+    <div class="inner">
+      <div class="eyebrow" id="s4-eyebrow">O que você recebe</div>
+      <div class="stat-list">
+        <div class="stat-row" id="s4-r1"><span class="chk">✓</span><span class="n">104</span><span>temas profissionais</span></div>
+        <div class="stat-row" id="s4-r2"><span class="chk">✓</span><span class="n">13</span><span>blocos temáticos</span></div>
+        <div class="stat-row" id="s4-r3"><span class="chk">✓</span><span class="n">416</span><span>áudios de prática</span></div>
+        <div class="stat-row" id="s4-r4"><span class="chk">✓</span><span class="n">7</span><span>etapas por tema</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scene 5: Offer -->
+  <div class="scene" id="s5">
+    <div class="inner">
+      <div class="price-wrap">
+        <div class="price-note" id="s5-note">PAGAMENTO ÚNICO</div>
+        <div class="price-value" id="s5-price"><span class="cur">R$</span>49,90</div>
+        <div class="guarantee" id="s5-guarantee">🛡 Garantia de 7 dias</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scene 6: CTA -->
+  <div class="scene" id="s6">
+    <div class="inner">
+      <div class="cta-headline" id="s6-headline">Quero destravar<br>meu inglês</div>
+      <div class="arrow" id="s6-arrow">&#8595;</div>
+    </div>
+    <div class="brand-small" id="s6-brand">Lumos Social</div>
+  </div>
+
+<script>
+const SCENES = [
+  { id: 's1', start: 0.0,  end: 5.0 },
+  { id: 's2', start: 4.6,  end: 9.6 },
+  { id: 's3', start: 9.2,  end: 14.2 },
+  { id: 's4', start: 13.8, end: 19.3 },
+  { id: 's5', start: 18.9, end: 23.9 },
+  { id: 's6', start: 23.5, end: 29.5 },
+];
+const TOTAL_DURATION = 29.5;
+
+function clamp(v, lo, hi){ return Math.max(lo, Math.min(hi, v)); }
+
+function sceneOpacity(t, start, end, fadeDur){
+  fadeDur = fadeDur || 0.5;
+  if (t < start || t > end) return 0;
+  const fadeIn = clamp((t - start) / fadeDur, 0, 1);
+  const fadeOut = clamp((end - t) / fadeDur, 0, 1);
+  return Math.min(fadeIn, fadeOut);
+}
+
+function reveal(el, localT, atTime, dur, fromY){
+  dur = dur === undefined ? 0.5 : dur;
+  fromY = fromY === undefined ? 28 : fromY;
+  const p = clamp((localT - atTime) / dur, 0, 1);
+  el.style.opacity = p;
+  el.style.transform = 'translateY(' + ((1 - p) * fromY) + 'px)';
+}
+
+function render(t){
+  for (const sc of SCENES){
+    const el = document.getElementById(sc.id);
+    const op = sceneOpacity(t, sc.start, sc.end);
+    el.style.opacity = op;
+    el.style.pointerEvents = op > 0 ? 'auto' : 'none';
+  }
+  const local = (sc) => t - sc.start;
+
+  // Scene 1
+  reveal(document.getElementById('s1-eyebrow'), local(SCENES[0]), 0.0, 0.5);
+  reveal(document.getElementById('s1-headline'), local(SCENES[0]), 0.25, 0.6, 40);
+  reveal(document.getElementById('s1-sub'), local(SCENES[0]), 1.0, 0.6, 24);
+
+  // Scene 2
+  reveal(document.getElementById('s2-headline'), local(SCENES[1]), 0.0, 0.5, 30);
+  reveal(document.getElementById('s2-quote'), local(SCENES[1]), 0.7, 0.6, 24);
+  reveal(document.getElementById('s2-tag'), local(SCENES[1]), 1.6, 0.5, 18);
+
+  // Scene 3
+  reveal(document.getElementById('s3-eyebrow'), local(SCENES[2]), 0.0, 0.5);
+  reveal(document.getElementById('s3-wordmark'), local(SCENES[2]), 0.25, 0.6, 30);
+  reveal(document.getElementById('s3-cover'), local(SCENES[2]), 0.9, 0.6, 30);
+
+  // Scene 4
+  reveal(document.getElementById('s4-eyebrow'), local(SCENES[3]), 0.0, 0.5);
+  reveal(document.getElementById('s4-r1'), local(SCENES[3]), 0.5, 0.45, 20);
+  reveal(document.getElementById('s4-r2'), local(SCENES[3]), 1.0, 0.45, 20);
+  reveal(document.getElementById('s4-r3'), local(SCENES[3]), 1.5, 0.45, 20);
+  reveal(document.getElementById('s4-r4'), local(SCENES[3]), 2.0, 0.45, 20);
+
+  // Scene 5
+  reveal(document.getElementById('s5-note'), local(SCENES[4]), 0.0, 0.5);
+  const pricLocal = local(SCENES[4]);
+  const pp = clamp((pricLocal - 0.3) / 0.5, 0, 1);
+  const priceEl = document.getElementById('s5-price');
+  priceEl.style.opacity = pp;
+  const scale = 0.7 + 0.3 * pp;
+  priceEl.style.transform = 'scale(' + scale + ')';
+  reveal(document.getElementById('s5-guarantee'), pricLocal, 1.1, 0.5, 18);
+
+  // Scene 6
+  reveal(document.getElementById('s6-headline'), local(SCENES[5]), 0.0, 0.55, 30);
+  reveal(document.getElementById('s6-brand'), local(SCENES[5]), 0.9, 0.5, 0);
+  const arrowEl = document.getElementById('s6-arrow');
+  const aLocal = local(SCENES[5]);
+  const aOp = clamp((aLocal - 0.4) / 0.5, 0, 1);
+  const bob = Math.sin(t * 4.2) * 10;
+  arrowEl.style.opacity = aOp;
+  arrowEl.style.transform = 'translateY(' + bob + 'px)';
+}
+
+window.__render = render;
+window.__TOTAL_DURATION = TOTAL_DURATION;
+render(0);
+</script>
+</body>
+</html>
